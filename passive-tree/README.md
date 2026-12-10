@@ -8,6 +8,8 @@ Single self-contained HTML files (game art embedded), one per game patch: downlo
 
 Features: pan / zoom (mouse wheel, touch pinch), English / Russian, class and ascendancy selection (the ascendancy
 opens in its own panel), search with highlighting (Enter jumps to the next match), click to allocate, point counter.
+Keywords and granted skills in tooltips work as in game: press Alt to pin a tooltip, then hover an underlined word
+to see its explanation (popups nest; Alt again, Esc or a click on the tree closes them).
 
 URL hash presets: `#lang=ru&class=Monk&asc=Invoker&x=0&y=0&z=0.2&q=mana`.
 
