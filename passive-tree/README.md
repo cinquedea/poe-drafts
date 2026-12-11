@@ -4,6 +4,7 @@ Single self-contained HTML files (game art embedded), one per game patch: downlo
 
 | Patch | File |
 |---|---|
+| 1.0.0.1 | [poe2-passive-tree-1.0.0.1.html](poe2-passive-tree-1.0.0.1.html) |
 | 0.5.5.10 | [poe2-passive-tree-0.5.5.10.html](poe2-passive-tree-0.5.5.10.html) |
 
 Features: pan / zoom (mouse wheel, touch pinch), English / Russian, class and ascendancy selection (the ascendancy
