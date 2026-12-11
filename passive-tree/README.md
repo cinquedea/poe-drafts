@@ -9,6 +9,8 @@ Single self-contained HTML files (game art embedded), one per game patch: downlo
 
 Features: pan / zoom (mouse wheel, touch pinch), English / Russian, class and ascendancy selection (the ascendancy
 opens in its own panel), search with highlighting (Enter jumps to the next match), click to allocate, point counter.
+Class variants: nodes that a class replaces with its own (classes sharing a start differ in the nodes around
+it) change with the class selection.
 Keywords and granted skills in tooltips work as in game: press Alt to pin a tooltip, then hover an underlined word
 to see its explanation (popups nest; Alt again, Esc or a click on the tree closes them).
 
